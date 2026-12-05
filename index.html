@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dapur Sari · Indonesian private chef in New York</title>
+<meta name="description" content="Dapur Sari is Chef Sari Wijaya's private Indonesian kitchen in New York: rijsttafel dinners at home, sambal workshops for teams, and gift boxes for brands.">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:title" content="Dapur Sari · Indonesian private chef in New York">
+<meta property="og:description" content="Rijsttafel dinners at home, sambal workshops for teams, and gift boxes for brands. Cooked by Chef Sari Wijaya.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #2a1a12;
+    --muted: #6b5548;
+    --paper: #fbf5ec;
+    --card: #fffaf3;
+    --line: #ead9c4;
+    --chili: #b8321f;
+    --turmeric: #e0a526;
+    --pandan: #3f7d4e;
+    --night: #1f2a24;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; font: 16px/1.6 Inter, system-ui, sans-serif; color: var(--ink); background: var(--paper); }
+  h1, h2, h3 { font-family: Fraunces, Georgia, serif; line-height: 1.15; margin: 0 0 .5em; }
+  h1 { font-size: clamp(2.4rem, 6vw, 4.2rem); }
+  h2 { font-size: clamp(1.8rem, 4vw, 2.6rem); }
+  h3 { font-size: 1.3rem; }
+  p { margin: 0 0 1em; }
+  a { color: var(--chili); }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+  section { padding: 80px 0; }
+  .eyebrow { text-transform: uppercase; letter-spacing: .14em; font-size: .78rem; font-weight: 600; color: var(--chili); margin-bottom: 12px; }
+
+  /* nav */
+  nav { position: sticky; top: 0; z-index: 10; background: rgba(251,245,236,.92); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+  nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+  .logo { font-family: Fraunces, serif; font-weight: 700; font-size: 1.35rem; text-decoration: none; color: var(--ink); }
+  .logo span { color: var(--chili); }
+  nav ul { list-style: none; display: flex; gap: 24px; margin: 0; padding: 0; }
+  nav ul a { text-decoration: none; color: var(--ink); font-weight: 500; font-size: .95rem; }
+  nav ul a:hover { color: var(--chili); }
+  .btn { display: inline-block; padding: 12px 22px; border-radius: 999px; background: var(--chili); color: #fff; text-decoration: none; font-weight: 600; border: 0; cursor: pointer; font: inherit; font-weight: 600; }
+  .btn.ghost { background: transparent; color: var(--ink); border: 1.5px solid var(--ink); }
+  @media (max-width: 760px) { nav ul { display: none; } }
+
+  /* hero */
+  .hero { padding: 72px 0 88px; position: relative; overflow: hidden; }
+  .hero .wrap { display: grid; grid-template-columns: 1.15fr .85fr; gap: 48px; align-items: center; }
+  .hero p.lede { font-size: 1.2rem; color: var(--muted); max-width: 34em; }
+  .hero .ctas { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 24px; }
+  .plate { aspect-ratio: 1; border-radius: 50%; background: var(--card); border: 1px solid var(--line); box-shadow: 0 30px 60px -30px rgba(80,40,10,.35); display: grid; place-items: center; }
+  .plate svg { width: 92%; height: 92%; }
+  @media (max-width: 860px) { .hero .wrap { grid-template-columns: 1fr; } .plate { max-width: 360px; margin: 0 auto; } }
+
+  .batik { height: 18px; background:
+    radial-gradient(circle at 9px 9px, var(--turmeric) 4px, transparent 5px) 0 0/18px 18px,
+    var(--chili); }
+
+  /* about */
+  .about .wrap { display: grid; grid-template-columns: .8fr 1.2fr; gap: 56px; align-items: start; }
+  .portrait { aspect-ratio: 4/5; border-radius: 20px; background: linear-gradient(160deg, var(--pandan), var(--night)); color: #fff; display: flex; flex-direction: column; justify-content: flex-end; padding: 28px; }
+  .portrait .big { font-family: Fraunces, serif; font-size: 5rem; line-height: 1; }
+  .facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 28px; }
+  .facts div { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px; }
+  .facts b { display: block; font-family: Fraunces, serif; font-size: 1.6rem; color: var(--chili); }
+  @media (max-width: 860px) { .about .wrap { grid-template-columns: 1fr; } .facts { grid-template-columns: 1fr 1fr 1fr; } }
+
+  /* offers */
+  .offers { background: var(--night); color: #f4ece0; }
+  .offers .eyebrow { color: var(--turmeric); }
+  .offers h2 + p { color: #cfc3b3; max-width: 40em; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 22px; margin-top: 36px; }
+  .offer { background: #28362e; border: 1px solid #3a4a40; border-radius: 18px; padding: 28px; display: flex; flex-direction: column; }
+  .offer .price { font-family: Fraunces, serif; font-size: 1.5rem; color: var(--turmeric); margin: 4px 0 10px; }
+  .offer .meta { font-size: .9rem; color: #cfc3b3; margin-bottom: 14px; }
+  .offer ul { padding-left: 18px; margin: 0 0 16px; color: #e8dccb; }
+  .offer details { margin-top: auto; border-top: 1px solid #3a4a40; padding-top: 12px; }
+  .offer summary { cursor: pointer; font-weight: 600; color: var(--turmeric); }
+  .offer ol { padding-left: 18px; color: #e8dccb; margin: 10px 0 0; }
+  .tag { display: inline-block; font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; background: var(--turmeric); color: var(--night); border-radius: 999px; padding: 3px 10px; font-weight: 600; margin-bottom: 12px; align-self: flex-start; }
+
+  /* menu */
+  .menu .cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 28px; margin-top: 28px; }
+  .menu h3 { color: var(--pandan); border-bottom: 2px solid var(--turmeric); padding-bottom: 6px; }
+  .dish { margin-bottom: 14px; }
+  .dish b { display: block; }
+  .dish span { color: var(--muted); font-size: .93rem; }
+
+  /* gifts */
+  .gifts { background: #f5e6cf; }
+  .giftcard { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 28px; }
+  .giftcard .price { font-family: Fraunces, serif; font-size: 1.4rem; color: var(--chili); }
+  table { border-collapse: collapse; width: 100%; margin: 12px 0; font-size: .95rem; }
+  td, th { text-align: left; padding: 8px 6px; border-bottom: 1px solid var(--line); }
+
+  /* events */
+  .past { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 18px; margin-top: 28px; }
+  .past article { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 20px; }
+  .past .when { font-size: .82rem; color: var(--muted); text-transform: uppercase; letter-spacing: .08em; }
+
+  /* quotes */
+  .quotes { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 22px; margin-top: 28px; }
+  blockquote { margin: 0; background: var(--card); border-left: 4px solid var(--chili); border-radius: 0 14px 14px 0; padding: 20px 22px; font-family: Fraunces, serif; font-size: 1.1rem; }
+  blockquote cite { display: block; margin-top: 10px; font: 500 .88rem Inter, sans-serif; color: var(--muted); font-style: normal; }
+
+  /* faq */
+  .faq details { border-bottom: 1px solid var(--line); padding: 16px 0; }
+  .faq summary { cursor: pointer; font-weight: 600; font-size: 1.05rem; }
+  .faq details p { margin: 10px 0 0; color: var(--muted); }
+
+  /* contact */
+  .contact { background: var(--chili); color: #fff; }
+  .contact .eyebrow { color: #ffd98a; }
+  .contact .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; }
+  form { background: var(--card); color: var(--ink); border-radius: 18px; padding: 26px; display: grid; gap: 12px; }
+  label { font-size: .88rem; font-weight: 600; display: grid; gap: 4px; }
+  input, select, textarea { font: inherit; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; background: #fff; }
+  .formnote { font-size: .85rem; color: var(--muted); }
+  @media (max-width: 860px) { .contact .wrap { grid-template-columns: 1fr; } }
+
+  footer { background: var(--night); color: #a99d8d; font-size: .88rem; padding: 32px 0; }
+  footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+  footer a { color: #e8dccb; }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#">Dapur <span>Sari</span></a>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#experiences">Experiences</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#gifts">Gift boxes</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+    <a class="btn" href="#book">Book a date</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">Private chef · Indonesian home cooking · New York</div>
+      <h1>The Indonesian table I grew up at, set in your home.</h1>
+      <p class="lede">I'm Chef Sari Wijaya. I cook rijsttafel dinners for private parties, run sambal workshops for teams, and pack spice gift boxes for brands. Everything is made from scratch in my Queens kitchen, with the spice pastes ground the way my grandmother did it in Yogyakarta.</p>
+      <div class="ctas">
+        <a class="btn" href="#experiences">See experiences</a>
+        <a class="btn ghost" href="#book">Ask about a date</a>
+      </div>
+    </div>
+    <div class="plate" aria-hidden="true">
+      <!-- illustrated tumpeng plate -->
+      <svg viewBox="0 0 200 200">
+        <circle cx="100" cy="100" r="92" fill="#3f7d4e"/>
+        <circle cx="100" cy="100" r="80" fill="#fffaf3"/>
+        <g fill="#3f7d4e" opacity=".9">
+          <ellipse cx="45" cy="120" rx="18" ry="8" transform="rotate(-30 45 120)"/>
+          <ellipse cx="155" cy="120" rx="18" ry="8" transform="rotate(30 155 120)"/>
+        </g>
+        <path d="M100 38 L138 132 Q100 142 62 132 Z" fill="#e0a526"/>
+        <path d="M100 38 L106 52 Q100 55 94 52 Z" fill="#b8321f"/>
+        <circle cx="62" cy="148" r="10" fill="#b8321f"/>
+        <circle cx="138" cy="148" r="10" fill="#7a3d1c"/>
+        <rect x="86" y="140" width="28" height="10" rx="5" fill="#d98b3a"/>
+        <circle cx="48" cy="92" r="7" fill="#f2d16b"/>
+        <circle cx="152" cy="92" r="7" fill="#f2d16b"/>
+        <g fill="#b8321f"><circle cx="72" cy="70" r="3"/><circle cx="130" cy="72" r="3"/><circle cx="118" cy="58" r="2.5"/></g>
+      </svg>
+    </div>
+  </div>
+</header>
+
+<div class="batik" aria-hidden="true"></div>
+
+<section id="about" class="about">
+  <div class="wrap">
+    <div class="portrait">
+      <div class="big">Sari</div>
+      <div>Chef &amp; owner, Dapur Sari<br>Born in Yogyakarta · cooking in New York since 2016</div>
+    </div>
+    <div>
+      <div class="eyebrow">About</div>
+      <h2>Big flavors, long tables, everyone goes home full.</h2>
+      <p>Dapur means kitchen in Indonesian. Mine started as Sunday dinners for homesick friends in Jackson Heights and grew into a private chef business that now cooks for birthdays, wedding rehearsals, product launches and team offsites across New York.</p>
+      <p>I trained at the Institute of Culinary Education and spent four years on the line in Manhattan before going out on my own in 2021. My cooking is Javanese at heart: sweet soy, slow coconut braises, bright sambals. I add dishes from Padang, Bali and Manado as the season and the guests call for.</p>
+      <p>I'm happy to cook halal, vegetarian, vegan, gluten-free and nut-free menus, and I always tell guests what's spicy before they find out the hard way.</p>
+      <div class="facts">
+        <div><b>300+</b>dinners cooked</div>
+        <div><b>6–40</b>guests per event</div>
+        <div><b>4.9★</b>from 120 reviews</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experiences" class="offers">
+  <div class="wrap">
+    <div class="eyebrow">Experiences</div>
+    <h2>Private dinners, team workshops, and brand events</h2>
+    <p>Every experience includes shopping, cooking, serving and cleanup. I bring my own cookware, serving pieces and one assistant for groups over 12. Prices are before tax and an 18% service charge.</p>
+
+    <div class="grid">
+      <article class="offer">
+        <span class="tag">Most booked</span>
+        <h3>Rijsttafel dinner at home</h3>
+        <div class="price">$125 a person</div>
+        <div class="meta">6 to 20 guests · 3 hours · Manhattan, Brooklyn and Queens</div>
+        <p>A Dutch-Indonesian "rice table": twelve small dishes served family style, from beef rendang to gado-gado, with three sambals and a dessert of klepon.</p>
+        <ul>
+          <li>12 dishes, rice and krupuk</li>
+          <li>Three house sambals</li>
+          <li>Welcome drink of es jeruk or jamu</li>
+          <li>Dessert: klepon and pandan chiffon</li>
+          <li>Cleanup, so your kitchen is spotless</li>
+        </ul>
+        <details>
+          <summary>Run of show</summary>
+          <ol>
+            <li>4:30pm · I arrive and set up (90 minutes before guests)</li>
+            <li>6:00pm · Welcome drinks and satay off the grill</li>
+            <li>6:45pm · Rijsttafel served, and I explain each dish</li>
+            <li>8:15pm · Dessert and Javanese coffee</li>
+            <li>9:00pm · Cleanup done, I'm out the door</li>
+          </ol>
+        </details>
+      </article>
+
+      <article class="offer">
+        <span class="tag">For teams</span>
+        <h3>Sambal workshop for your team</h3>
+        <div class="price">$75 a person</div>
+        <div class="meta">10 to 40 people · 90 minutes · at your office or event space</div>
+        <p>Everyone grinds their own sambal on a stone cobek, learns why shallots and shrimp paste matter, then eats it with fried tempeh and rice. Loud, hands-on and a great icebreaker.</p>
+        <ul>
+          <li>A cobek and ulekan (mortar and pestle) for every pair</li>
+          <li>Fresh chilies, shallots, garlic and terasi</li>
+          <li>Tempeh, tofu and rice to eat it with</li>
+          <li>A jar of your own sambal to take home</li>
+          <li>Recipe card</li>
+        </ul>
+        <details>
+          <summary>Run of show</summary>
+          <ol>
+            <li>0:00 · Setup, 60 minutes before start</li>
+            <li>0:10 · The story of sambal, and a tasting of three</li>
+            <li>0:25 · Grind your own, in pairs</li>
+            <li>1:00 · Eat together with tempeh and rice</li>
+            <li>1:30 · Jars sealed and labelled to take home</li>
+          </ol>
+        </details>
+      </article>
+
+      <article class="offer">
+        <span class="tag">For brands</span>
+        <h3>Satay night for launches and brand activations</h3>
+        <div class="price">from $65 a person</div>
+        <div class="meta">25 to 150 guests · 2 to 3 hours · anywhere in NYC, plus Jersey City and Hoboken</div>
+        <p>A live charcoal satay station with passed bites, built around your product or colors. I've done launch nights for a skincare brand, a cookware company and a travel app.</p>
+        <ul>
+          <li>Chicken, beef and tofu satay grilled to order</li>
+          <li>Four passed bites (martabak, lumpia, perkedel, bakwan)</li>
+          <li>Custom menu card with your branding</li>
+          <li>Two staff, plus one more per 50 guests</li>
+          <li>Indoor electric grill where charcoal isn't allowed</li>
+        </ul>
+        <details>
+          <summary>Run of show</summary>
+          <ol>
+            <li>2 hours before · Load in and set up the grill station</li>
+            <li>Doors · Passed bites start</li>
+            <li>+30 min · Satay station opens</li>
+            <li>Last hour · Dessert bites (kue lapis, klepon)</li>
+            <li>After · Load out in 45 minutes</li>
+          </ol>
+        </details>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="menu" class="menu">
+  <div class="wrap">
+    <div class="eyebrow">Sample menu</div>
+    <h2>A taste of what I cook</h2>
+    <p>Menus change with the season. We'll plan yours together on a call, around your guests and any allergies.</p>
+    <div class="cols">
+      <div>
+        <h3>To start</h3>
+        <div class="dish"><b>Sate ayam</b><span>Chicken satay, peanut sauce, sweet soy</span></div>
+        <div class="dish"><b>Lumpia Semarang</b><span>Bamboo shoot spring rolls, garlic vinegar</span></div>
+        <div class="dish"><b>Perkedel jagung</b><span>Corn fritters with lime leaf (v)</span></div>
+      </div>
+      <div>
+        <h3>The table</h3>
+        <div class="dish"><b>Rendang daging</b><span>Beef braised 6 hours in coconut and spice</span></div>
+        <div class="dish"><b>Ayam bakar Taliwang</b><span>Grilled chicken with a Lombok chili glaze</span></div>
+        <div class="dish"><b>Gado-gado</b><span>Blanched vegetables, tofu, egg, peanut dressing (v)</span></div>
+        <div class="dish"><b>Sayur lodeh</b><span>Vegetables in turmeric coconut broth (vg)</span></div>
+        <div class="dish"><b>Ikan bumbu Bali</b><span>Fish in a tomato and chili sambal</span></div>
+      </div>
+      <div>
+        <h3>Sambals</h3>
+        <div class="dish"><b>Sambal terasi</b><span>Shrimp paste, red chili, lime</span></div>
+        <div class="dish"><b>Sambal matah</b><span>Raw shallot, lemongrass, coconut oil (vg)</span></div>
+        <div class="dish"><b>Sambal ijo</b><span>Green chili from Padang (vg)</span></div>
+      </div>
+      <div>
+        <h3>Sweet</h3>
+        <div class="dish"><b>Klepon</b><span>Pandan rice balls filled with palm sugar (vg)</span></div>
+        <div class="dish"><b>Pandan chiffon</b><span>Light as air, with coconut cream</span></div>
+        <div class="dish"><b>Es teler</b><span>Avocado, jackfruit and coconut, iced</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="gifts" class="gifts">
+  <div class="wrap">
+    <div class="eyebrow">Gift boxes</div>
+    <h2>Sambal &amp; spice boxes for clients, teams and events</h2>
+    <div class="grid">
+      <div class="giftcard">
+        <h3>The Sambal Trio box</h3>
+        <div class="price">$45 each</div>
+        <p>Three 8 oz jars (sambal terasi, sambal matah, sambal bawang), a bag of cassava krupuk and a recipe card, in a batik-wrapped kraft box.</p>
+        <table>
+          <tr><th>Order size</th><th>Price each</th></tr>
+          <tr><td>10 to 49 boxes</td><td>$45</td></tr>
+          <tr><td>50 to 199 boxes</td><td>$40</td></tr>
+          <tr><td>200+ boxes</td><td>$36</td></tr>
+        </table>
+        <p><b>Minimum order:</b> 10 boxes. <b>Lead time:</b> 3 weeks. Rush in 10 days for $5 more a box.</p>
+      </div>
+      <div class="giftcard">
+        <h3>The Rendang Kit</h3>
+        <div class="price">$65 each</div>
+        <p>Everything to cook rendang for four at home: my bumbu spice paste, kerisik (toasted coconut), dried lime leaves, palm sugar and a step-by-step video link.</p>
+        <table>
+          <tr><th>Order size</th><th>Price each</th></tr>
+          <tr><td>10 to 49 kits</td><td>$65</td></tr>
+          <tr><td>50+ kits</td><td>$58</td></tr>
+        </table>
+        <p><b>Minimum order:</b> 10 kits. <b>Lead time:</b> 4 weeks.</p>
+      </div>
+      <div class="giftcard">
+        <h3>Personalizing &amp; shipping</h3>
+        <ul>
+          <li>Your logo on the jar labels and the box sleeve</li>
+          <li>A handwritten-style note card with your message</li>
+          <li>Custom batik wrap in your brand colors (100+ boxes)</li>
+        </ul>
+        <p><b>Shipping:</b> anywhere in the continental US. Ground shipping is $12 a box to individual addresses, or free delivery to one NYC address. Send me a spreadsheet of names and addresses and I'll handle the rest.</p>
+        <p>Jars are shelf stable for 3 months; refrigerate after opening.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="past">
+  <div class="wrap">
+    <div class="eyebrow">Recent events</div>
+    <h2>Where I've been cooking</h2>
+    <div class="past">
+      <article><div class="when">Oct 2026 · Brooklyn</div><h3>Diwali × Lebaran potluck dinner</h3><p>A shared table for 32 with a South Asian supper club: rendang next to biryani.</p></article>
+      <article><div class="when">Sep 2026 · SoHo</div><h3>Skincare launch, satay night</h3><p>120 guests, a turmeric-and-tamarind menu matched to the new jamu-inspired serum.</p></article>
+      <article><div class="when">Jul 2026 · Long Island City</div><h3>Design team sambal-off</h3><p>28 people, 14 cobeks, one very competitive spice tasting.</p></article>
+      <article><div class="when">May 2026 · Upper West Side</div><h3>Rehearsal dinner rijsttafel</h3><p>18 guests from three continents, halal menu, a tumpeng to cut for the couple.</p></article>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="eyebrow">Kind words</div>
+    <h2>From past hosts</h2>
+    <div class="quotes">
+      <blockquote>"Our team still talks about the sambal workshop. Best offsite activity we've done, and the jars were gone from the office fridge by Monday."<cite>Operations lead, design studio in LIC</cite></blockquote>
+      <blockquote>"Sari turned my small apartment into a feast. Twelve dishes, zero stress, and the kitchen was cleaner than when she arrived."<cite>Private dinner host, Park Slope</cite></blockquote>
+      <blockquote>"We sent 180 Sambal Trio boxes to clients for the holidays. On time, beautifully wrapped, and people wrote back to thank us."<cite>Marketing manager, fintech startup</cite></blockquote>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="faq">
+  <div class="wrap">
+    <div class="eyebrow">Good to know</div>
+    <h2>Questions people ask</h2>
+    <details><summary>How far ahead should I book?</summary><p>Two weeks' notice for private dinners and workshops, four weeks for brand events over 50 guests. Gift boxes need 3 weeks. I can sometimes do last-minute dates, so ask.</p></details>
+    <details><summary>Where do you travel?</summary><p>Manhattan, Brooklyn and Queens at no charge. The Bronx, Staten Island, Jersey City and Hoboken add a $75 travel fee. Westchester and Long Island add $150. Further away, ask me.</p></details>
+    <details><summary>How do deposits and cancellations work?</summary><p>A 50% deposit holds your date, and the rest is due the day before. You can cancel free up to 14 days before. Within 14 days the deposit is kept, and you can move the date once at no charge. I send invoices and take card, ACH or Zelle.</p></details>
+    <details><summary>Can you handle allergies and diets?</summary><p>Yes. I cook halal by default when asked, and I can make the whole menu vegetarian, vegan, gluten-free or nut-free. Peanut sauce is swapped for a cashew-free coconut sauce for nut allergies.</p></details>
+    <details><summary>What do I need to provide?</summary><p>For dinners, a working stove and oven and a table. For workshops, tables for everyone and access to a sink. I bring cookware, serving pieces, plates and cutlery for up to 40.</p></details>
+    <details><summary>Do you have insurance?</summary><p>Yes, $2M general liability. I can add your company or venue as additionally insured and send the certificate within a day. I hold a NYC Food Protection Certificate.</p></details>
+  </div>
+</section>
+
+<section id="book" class="contact">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">Book a date</div>
+      <h2>Tell me about your table.</h2>
+      <p>Send the date, number of guests and what you're celebrating. I reply within a day with a sample menu and a quote.</p>
+      <p><b>Email:</b> hello@dapursari.example<br>
+         <b>Phone / WhatsApp:</b> (555) 014-2290<br>
+         <b>Kitchen:</b> Jackson Heights, Queens, NY</p>
+      <p>Weekend dates in November and December go fast.</p>
+    </div>
+    <form onsubmit="event.preventDefault(); this.querySelector('.formnote').textContent = 'Thanks! This is a demo site, so nothing was sent.';">
+      <label>Your name <input required placeholder="Ayu Rahman"></label>
+      <label>Email <input type="email" required placeholder="you@company.com"></label>
+      <label>What are you planning?
+        <select><option>Rijsttafel dinner at home</option><option>Sambal workshop for a team</option><option>Brand event / launch</option><option>Gift boxes</option><option>Something else</option></select>
+      </label>
+      <label>Date and number of guests <input placeholder="Sat Mar 14, about 16 people"></label>
+      <label>Anything else? <textarea rows="3" placeholder="Allergies, venue, budget, the occasion..."></textarea></label>
+      <button class="btn" type="submit">Send inquiry</button>
+      <div class="formnote">I reply within 24 hours.</div>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>© 2026 Dapur Sari · Indonesian private chef · New York</div>
+    <div>Demo site: Dapur Sari and Chef Sari Wijaya are fictional, made to test host onboarding.</div>
+  </div>
+</footer>
+
+</body>
+</html>
